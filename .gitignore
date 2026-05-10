@@ -1,0 +1,16 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+app/build
+mediapipe-object-detection/.gradle
+mediapipe-object-detection/build
+mediapipe-object-detection/app/build
+*.apk
+*.aab
