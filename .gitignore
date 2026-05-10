@@ -14,3 +14,7 @@ mediapipe-object-detection/build
 mediapipe-object-detection/app/build
 *.apk
 *.aab
+gh_token.txt
+assets/efficientdet_lite2.tflite
+assets/efficientdet_lite0.tflite
+app-debug.apk
